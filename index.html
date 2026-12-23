@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GD ModMenu</title>
+<style>
+body{margin:0;background:#101020;color:white;font-family:Arial;text-align:center}
+#menu{background:#202044;border:2px solid #8c55ff;border-radius:15px;
+width:85%;max-width:350px;margin:40px auto;padding:15px}
+h2{color:#bd91ff}
+.item{display:flex;justify-content:space-between;align-items:center;
+padding:13px;margin:8px 0;background:#30305c;border-radius:9px}
+input{width:22px;height:22px;accent-color:#9c65ff}
+button{background:#874cff;color:white;border:0;border-radius:8px;padding:12px;margin:5px}
+#preview{display:none;background:#111;border:2px solid #9c65ff;padding:15px}
+.block{display:inline-block;width:35px;height:35px;background:#55ddff;margin:5px}
+</style>
+</head>
+<body>
+<div id="menu">
+<h2>GD MEGABOT</h2>
+<p>Mobile Mod Menu v1</p>
+
+<div class="item">Speed Hack <input type="checkbox"></div>
+<div class="item">Noclip <input type="checkbox"></div>
+<div class="item">Noclip Accuracy <input type="checkbox"></div>
+
+<button onclick="preview()">Preview Mode (Layout)</button>
+<div id="preview">
+<h3>Layout Preview</h3>
+<div class="block"></div>
+<div class="block"></div>
+<div class="block"></div>
+<p>Example layout only</p>
+</div>
+</div>
+<script>
+function preview(){
+let p=document.getElementById('preview');
+p.style.display=p.style.display==='block'?'none':'block';
+}
+</script>
+</body>
+</html>
